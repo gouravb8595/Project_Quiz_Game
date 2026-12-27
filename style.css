@@ -62,7 +62,7 @@ body {
   margin-bottom: 1rem;
 }
 
-#answer-container {
+#answers-container {
   display: flex;
   flex-direction: column;
   gap: 10px;
@@ -92,8 +92,8 @@ body {
 }
 #progress {
   height: 100%;
-  background-color: rgba(255, 229, 229, 0.847);
-  width: 30%;
+  background-color: rgba(206, 87, 87, 0.847);
+  width: 0;
 }
 #result-info {
   background-color: rgb(255, 241, 235);
@@ -166,4 +166,15 @@ button {
     font-size: 1rem;
     line-height: 1.1;
   }
+}
+
+.answer-button.correct {
+  border: 2px solid rgb(57, 249, 118);
+  color: rgb(5, 167, 5);
+  background-color: rgba(180, 255, 173, 0.813);
+}
+.answer-button.incorrect {
+  border: 2px solid rgb(254, 42, 42);
+  color: rgb(255, 32, 32);
+  background-color: rgb(252, 199, 189);
 }
